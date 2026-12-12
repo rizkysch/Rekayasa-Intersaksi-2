@@ -1,0 +1,11 @@
+{
+  "name": "shopeefood-merchant-resolution-prototype",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test",
+    "lint": "node --check src/app.js && node --check src/domain.js && node --check scripts/build.mjs && node --check tests/app.test.mjs"
+  }
+}

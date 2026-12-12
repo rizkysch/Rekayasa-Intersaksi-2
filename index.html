@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#EE4D2D">
+  <meta name="description" content="Bantuan pesanan ShopeeFood: chat restoran dan laporkan kendala pesanan dengan cepat.">
+  <title>Rincian Pesanan · ShopeeFood</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="src/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar"><button class="icon-button" id="backButton" aria-label="Kembali">←</button><div class="brand"><span class="brand-mark">s</span><span>ShopeeFood</span></div><span class="order-short">Pesanan #SF-284019</span></header>
+    <main id="app" aria-live="polite"></main>
+    <footer class="footer-note">Butuh bantuan? Kami siap menemani sampai kendala selesai.</footer>
+  </div>
+  <div id="modalRoot"></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="src/domain.js"></script>
+  <script src="src/app.js"></script>
+</body>
+</html>
