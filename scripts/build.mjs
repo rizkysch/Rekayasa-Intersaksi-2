@@ -4,4 +4,5 @@ await rm('dist', { recursive: true, force: true });
 await mkdir('dist/src', { recursive: true });
 await cp('index.html', 'dist/index.html');
 await cp('src', 'dist/src', { recursive: true });
+await cp('worksheet14', 'dist/worksheet14', { recursive: true });
 console.log('Build complete: static prototype copied to dist/');

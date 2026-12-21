@@ -1,0 +1,54 @@
+.iteration .app-shell { max-width: 480px; }
+.iteration .topbar { height: auto; min-height: 60px; flex-wrap: wrap; }
+.version-nav { display: flex; align-items: center; gap: 8px; margin-left: auto; font-size: 12px; }
+.version-nav a, .version-nav span { padding: 5px 8px; border-radius: var(--radius-full); }
+.version-nav a { color: var(--text-secondary); }
+.version-nav span { background: var(--primary-light); color: var(--primary-hover); font-weight: 600; }
+.iteration main { padding: var(--space-4); }
+.iteration-heading { margin: 4px 0 var(--space-4); }
+.iteration-heading h1 { margin: 4px 0; }
+.iteration-grid { display: grid; gap: var(--space-3); grid-template-columns: minmax(0, 1fr); grid-template-areas: "order" "support" "payment" "demo"; }
+.iteration-grid > .card { margin: 0; min-width: 0; }
+.iteration-order { grid-area: order; }
+.iteration-support { grid-area: support; border-color: #ffd7cc; }
+.iteration-payment { grid-area: payment; }
+.iteration-demo { grid-area: demo; }
+.support-heading { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; }
+.support-heading h2 { margin: 0; }
+.support-icon { display: grid; place-items: center; width: 40px; height: 40px; border-radius: var(--radius-full); background: var(--primary-light); color: var(--primary); font-size: 22px; flex-shrink: 0; }
+.iteration-support .active-banner { margin-bottom: 0; }
+.iteration-support .chat-time-banner {
+  min-height: 36px;
+  padding: 6px 10px;
+  gap: 6px 10px;
+  flex-wrap: wrap;
+  border-radius: var(--radius-md);
+  font-size: 12px;
+}
+.time-banner-label { display: inline-flex; align-items: center; gap: 4px; font-weight: 600; }
+.chat-time-banner .timer-pill { padding: 1px 5px; font-size: 13px; }
+.chat-time-banner.warning { background: var(--warning-light); border-color: var(--warning); color: #854d0e; }
+.chat-time-banner.warning .timer-pill { background: transparent; color: #854d0e; }
+.chat-time-banner.expired { background: var(--danger-light); border-color: var(--danger); color: #991b1b; }
+.chat-time-banner.expired .timer-pill { background: transparent; color: #991b1b; }
+.time-banner-warning { font-weight: 600; }
+.iteration-support .action-stack { grid-template-columns: 1fr; margin: 12px 0 0; }
+.support-hint { font-size: 12px; margin: 10px 0 0; }
+.iteration-support .report-status-card { margin: 12px 0 0; }
+.iteration-support .status-pill { margin: 5px 0; white-space: normal; }
+.items-heading { margin: 16px 0 0; }
+.iteration-payment .menu-row { flex-wrap: wrap; }
+.iteration .chat-page { margin: calc(-1 * var(--space-4)); }
+.chat-time-banner { margin: 0; padding: 7px 14px; border-radius: 0; border-width: 0 0 1px; justify-content: space-between; font-size: 12px; }
+.chat-time-banner strong { font-variant-numeric: tabular-nums; }
+.chat-time-banner.warning { background: var(--warning-light); border-color: var(--warning); color: #854d0e; }
+.chat-time-banner.expired { background: var(--danger-light); border-color: var(--danger); color: #991b1b; }
+.time-banner-warning { font-weight: 600; }
+@media (min-width: 640px) {
+  .iteration .app-shell { width: 100%; }
+}
+@media (max-width: 420px) {
+  .iteration .topbar { gap: 6px; padding-inline: 10px; }
+  .version-nav { gap: 2px; font-size: 11px; }
+  .version-nav a, .version-nav span { padding: 4px 5px; }
+}

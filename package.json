@@ -6,6 +6,6 @@
   "scripts": {
     "build": "node scripts/build.mjs",
     "test": "node --test",
-    "lint": "node --check src/app.js && node --check src/domain.js && node --check scripts/build.mjs && node --check tests/app.test.mjs"
+    "lint": "node --check src/app.js && node --check src/domain.js && node --check worksheet14/app.js && node --check worksheet14/layout.js && node --check scripts/build.mjs && node --check scripts/verify-worksheet14.mjs && node --check tests/app.test.mjs"
   }
 }
